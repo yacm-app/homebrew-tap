@@ -1,6 +1,6 @@
 cask "yacm" do
-  version "1.3.1"
-  sha256 "2698cb6811cccea0e1d7eb84937e920fa3e95b9074e8878cdc4fe343f1ae6264"
+  version "1.3.2"
+  sha256 "8ca404849e31697dfeb174ff3e5edf9468a3de51531df91f37ca92a1cecb548c"
 
   url "https://github.com/yacm-app/yacm/releases/download/v#{version}/YACM-#{version}-macos.dmg",
       verified: "github.com/yacm-app/yacm/"
